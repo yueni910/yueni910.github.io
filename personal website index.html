@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yueni Chen — Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f8f9fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Navigation Bar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    /* Header Section */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 40px;
+      background: linear-gradient(135deg, #dce7ff, #f1f5ff);
+    }
+
+    .header-content {
+      max-width: 900px;
+      display: flex;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;  
+    object-fit: cover;    
+    object-position: center top; 
+    display: block;
+
+    }
+
+    .linkedin-btn {
+    display: inline-block;
+    padding: 5px 15px;
+    font-size: 14px;
+    background-color: #0077B5; 
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.linkedin-btn:hover {
+    background-color: #005582;
+}
+
+
+    h1 {
+      font-size: 48px;
+      margin: 0;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      color: #555;
+      margin-top: 8px;
+    }
+
+    /* Section */
+    section {
+      padding: 60px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    p, li {
+      font-size: 18px;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    /* Card layout */
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+      margin-bottom: 30px;
+    }
+.scroll-gallery {
+    display: flex;
+    overflow-x: auto;        /* 横向滚动 */
+    gap: 20px;               /* 图片间距 */
+    padding: 15px;
+    scroll-snap-type: x mandatory; /* 滚动吸附 */
+}
+
+.scroll-gallery img {
+    width: 400px;            /* 设置图片宽度 */
+    height: 250px;           /* 统一高度 */
+    object-fit: cover;       /* 让图片裁剪得更漂亮 */
+    border-radius: 10px;     /* 圆角 */
+    scroll-snap-align: center;
+    flex-shrink: 0;          /* 不压缩图片 */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.scroll-gallery img:hover {
+    transform: scale(1.05);  /* 鼠标悬停放大 */
+}
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 40px;
+      margin-top: 40px;
+      background: #f1f2f4;
+      font-size: 14px;
+      color: #777;
+    }
+
+
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Yueni Chen</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="header">
+  <div class="header-content">
+    <img src="https://github.com/yueni910/image.github.io/blob/b7181b891a3f5a47e6b77c22c0be97c229efe79f/IMG_1271.JPG?raw=true" 
+     alt="Profile Photo" 
+     class="profile-img">
+
+    <a class="linkedin-btn" href="https://www.linkedin.com/in/yueni-chen-a53b4a346" target="_blank">
+         View my LinkedIn
+    </a>
+
+
+    <div>
+      <h1>Yueni Chen</h1>
+      <div class="subtitle">Statistics Major · Data Enthusiast · Aspiring Analyst</div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am a third-year Statistics major at York University with strong interests in
+      data analytics, predictive modelling, and statistical computing. I enjoy exploring
+      how data can drive decision‑making and improve real‑world outcomes.
+    </p>
+    <p>
+      I have experience in R, MATLAB, SQL, and Python, and I am actively developing my
+      portfolio through academic projects and self‑learning. I am seeking opportunities
+      to apply my analytical skills in professional settings.
+    </p>
+    <a class="resume-btn" href="https://github.com/yueni910/pdf.github.io/raw/main/Resume-Yueni.pdf" target="_blank">View Resume (PDF)</a>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Programming:</strong> R, Python, MATLAB, SQL</li>
+      <li><strong>Data Analysis:</strong> Regression, visualization, exploratory analysis</li>
+      <li><strong>Tools:</strong> Power BI, Excel, GitHub</li>
+      <li><strong>Statistics:</strong> Hypothesis testing, distributions, modelling</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Experience</h2>
+    <div>
+     <h3>Business Operations Intern — Sinotrans Central China Co., Ltd.</h3>
+     <p><em>May 2025 – Aug 2025 · Qingdao, China</em></p>
+     <ul>
+        <li>Analyzed key business performance indicators (shipment volume, revenue) and delivered actionable operational insights.</li>
+        <li>Developed interactive Power BI dashboards to support data-driven decision making.</li>
+        <li>Detected operational anomalies through real‑time monitoring and improved data governance workflows.</li>
+        <li>Collaborated with cross‑functional teams to optimize reporting and reduce processing delays.</li>
+     </ul>
+    </div>
+
+   <div style="margin-top:24px">
+          <h3>Statistics Projects & Academic Experience — York University</h3>
+          <p><em>2024 – Present · Toronto, Canada</em></p>
+          <ul>
+            <li>Conducted predictive modelling, hypothesis testing, and experimental design as part of coursework and independent study.</li>
+            <li>Applied R, MATLAB, and SQL to analyze datasets and produce reproducible reports.</li>
+            <li>Presented technical findings clearly to peers and instructors, focusing on statistical interpretation.</li>
+          </ul>
+   </div>
+</section>
+ 
+  <h2> My Project Showcase </h2>
+  <div class="scroll-gallery">
+      <img src="https://raw.githubusercontent.com/yueni910/image.github.io/main/Screenshot%202025-11-30%20at%2020.06.54.jpg" alt="Project 1">
+      <img src="https://raw.githubusercontent.com/yueni910/image.github.io/main/Screenshot%202025-11-30%20at%2020.09.51.jpg" alt="Project 2">
+      <img src="https://raw.githubusercontent.com/yueni910/image.github.io/main/Screenshot%202025-11-30%20at%2020.32.46.jpg" alt="Project 3">
+
+  </div>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: c8165169@gmail.com</p>
+    <p>Phone number: 437-979-5664</p>
+    <p>LinkedIn: www.linkedin.com/in/yueni-chen-a53b4a346</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Yueni Chen — Personal Portfolio
+</footer>
+
+</body>
+</html>
